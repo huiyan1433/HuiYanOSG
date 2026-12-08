@@ -1,0 +1,34 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	// extensions.json section
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools", // common C/C++ support
+			"ms-vscode.cpptools-themes", // general C/C++ theme
+			"ms-vscode.cmake-tools" // cmake support
+		],
+		"unwantedRecommendations": []
+	},
+	// settings.json section
+	"settings": {
+		"cmake.cmakePath": "D:\\SDKTOOL\\CMake3.29\\bin\\cmake.exe",
+		"files.trimTrailingWhitespace": true,
+		"files.insertFinalNewline": true,
+		"files.trimFinalNewlines": true,
+		"cmake.configureOnOpen": true,
+		"cmake.generator": "Visual Studio 17 2022",
+		"cmake.configureArgs": [
+				"host=x64"
+			// "-T",	"host=x64"
+		],
+		"cmake.buildDirectory": "${sourceDir}/../build",
+		"terminal.integrated.windowsUseConptyDll": true,
+	},
+	"trae": {
+		"workspaceId": "45bf4c01c8f651a175e075f3f565c065"
+	}
+}
